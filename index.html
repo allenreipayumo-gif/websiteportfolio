@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allen Rei Payumo | AI-Powered Virtual Assistant & Systems Integration Specialist</title>
+  <meta name="description" content="Portfolio of Allen Rei Payumo, specializing in AI automation, systems integration, CRM/e-commerce backend operations, and executive support.">
+  
+  <!-- Font and Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon placeholder (we can use an inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%230d9488'/></svg>">
+</head>
+<body>
+  <!-- Mesh Glow Backgrounds (Visual Dynamism) -->
+  <div class="bg-glows" aria-hidden="true">
+    <div class="bg-grid-overlay"></div>
+    <canvas id="bg-canvas" class="bg-canvas"></canvas>
+    <div class="glow-circle glow-1"></div>
+    <div class="glow-circle glow-2"></div>
+    <div class="glow-circle glow-3"></div>
+    <div class="glow-circle glow-4"></div>
+    <div class="glow-circle glow-5"></div>
+  </div>
+
+  <!-- ==========================================
+       Header & Navigation
+       ========================================== -->
+  <header class="header">
+    <div class="logo-container">
+      <img src="assets/logo.png" alt="Rei Logo" class="logo" id="header-logo">
+    </div>
+    
+    <nav class="nav" id="main-nav">
+      <a href="#hero" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#toolkit" class="nav-link">Toolkit</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+      <a href="#pitch" class="nav-link">Why Me?</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    
+    <div class="controls">
+      <button class="theme-toggle" id="theme-btn" aria-label="Toggle dark/light theme">
+        <!-- Moon Icon (Dark Mode Active) -->
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        <!-- Sun Icon (Light Mode Active) -->
+        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+      </button>
+      
+      <a href="#contact" class="btn-cta">
+        <span>Let's Connect</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+      
+      <button class="menu-toggle" id="menu-btn" aria-label="Toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       Sidebar Dots Navigation
+       ========================================== -->
+  <div class="sidebar-nav">
+    <div class="sidebar-dot-container active" data-target="#hero">
+      <span class="sidebar-label">Home</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#about">
+      <span class="sidebar-label">About</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#toolkit">
+      <span class="sidebar-label">Toolkit</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#services">
+      <span class="sidebar-label">Services</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#experience">
+      <span class="sidebar-label">Experience</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#work">
+      <span class="sidebar-label">Work Gallery</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#testimonials">
+      <span class="sidebar-label">Testimonials</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#pitch">
+      <span class="sidebar-label">Why Me?</span>
+      <div class="sidebar-dot"></div>
+    </div>
+    <div class="sidebar-dot-container" data-target="#contact">
+      <span class="sidebar-label">Contact</span>
+      <div class="sidebar-dot"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       Main Content Container
+       ========================================== -->
+  <main>
+
+    <!-- Page 1: Hero Cover -->
+    <section id="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <img src="assets/logo.png" alt="Rei Logo Large" class="hero-logo">
+          
+          <div class="hero-meta">Execution Partner</div>
+          <h1 class="hero-title">Allen Rei Payumo</h1>
+          <p class="hero-subtitle">AI-Powered Virtual Assistant &amp; Systems Integration Specialist. Custom automations, e-commerce backends, and executive systems that run flawlessly.</p>
+          
+          <div class="hero-ctas">
+            <a href="#contact" class="btn-primary">Connect with Me</a>
+            <a href="#work" class="btn-secondary">View Work Gallery</a>
+          </div>
+        </div>
+        
+        <div class="hero-image-wrapper">
+          <div class="hero-image-glow"></div>
+          <div class="hero-image-frame">
+            <img src="assets/professional-image.png" alt="Allen Rei Payumo" class="hero-photo">
+          </div>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator">
+        <div class="scroll-indicator-mouse">
+          <div class="scroll-indicator-wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+      </div>
+    </section>
+
+    <!-- Page 2: About Me -->
+    <section id="about" class="reveal">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Operational Partner</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-paragraph">I am a systems-oriented execution partner with a solid foundation in Information Technology. Over the years, I have supported digital businesses, e-commerce brands, and executives by managing complex backend operations, customer communications, and administrative workflows.</p>
+          <p class="about-paragraph">I bring more than just traditional assistance to the table; I bring an operational and technology-driven mindset. Instead of simply executing manual tasks, I analyze your existing business workflows, eliminate operational bottlenecks, and deploy custom AI-driven automations to drastically reduce manual manpower.</p>
+        </div>
+        
+        <div class="about-quote-container">
+          <p class="about-quote">I thrive in environments where I can become a trusted operational partner, building scalable systems that run flawlessly behind the scenes so that business owners have the absolute confidence to step back and focus entirely on growth.</p>
+          <span class="about-author">— Allen Rei Payumo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 3: Technical Toolkit -->
+    <section id="toolkit" class="reveal">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Digital Capability</span>
+        <h2 class="section-title">Technical Toolkit</h2>
+      </div>
+      
+      <p class="toolkit-intro">My tech stack is constantly evolving to adapt to client needs. Current systems and platforms utilized include:</p>
+      
+      <div class="toolkit-grid">
+        <!-- AI & Automation -->
+        <div class="toolkit-card">
+          <div class="toolkit-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <h3 class="toolkit-card-title">AI &amp; Automation</h3>
+          <div class="toolkit-tags">
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+              ChatGPT
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10a10 10 0 0 0-10-10zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><circle cx="12" cy="12" r="3"/></svg>
+              Claude
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5Z"/></svg>
+              Gemini
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="6" cy="15" r="3"/><circle cx="18" cy="15" r="3"/><line x1="12" y1="8" x2="7.5" y2="12.5" stroke="currentColor" stroke-width="2"/><line x1="12" y1="8" x2="16.5" y2="12.5" stroke="currentColor" stroke-width="2"/><line x1="9" y1="15" x2="15" y2="15" stroke="currentColor" stroke-width="2"/></svg>
+              n8n
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 1 0 22 12 10 10 0 0 0 12 2zm-2 14v-8l6 4-6 4z"/></svg>
+              Make.com
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg>
+              Zapier
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M2 3h20l-8 9v7l-4 2v-9z"/></svg>
+              GHL
+            </span>
+          </div>
+        </div>
+        
+        <!-- E-Commerce & CRM -->
+        <div class="toolkit-card">
+          <div class="toolkit-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+          </div>
+          <h3 class="toolkit-card-title">E-Commerce &amp; CRM</h3>
+          <div class="toolkit-tags">
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M19 6h-2c0-2.76-2.24-5-5-5S7 3.24 7 6H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-3c1.66 0 3 1.34 3 3H9c0-1.66 1.34-3 3-3zm7 17H5V8h14v12z"/></svg>
+              Shopify
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M12 2L2 7v5c0 5.25 4.2 9.77 10 11 5.8-1.23 10-5.75 10-11V7L12 2zm0 18.9c-4.66-1.13-8-5.18-8-9.4V8.4l8-4 8 4v3.1c0 4.22-3.34 8.27-8 9.4z M9 11h6v2H9z"/></svg>
+              Checkout Champ CRM
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              Plytix PIM
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm12 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm1.5-7.5H17V9h2.2l1.3 1.5z"/></svg>
+              DSers
+            </span>
+          </div>
+        </div>
+        
+        <!-- Operations & Workspaces -->
+        <div class="toolkit-card">
+          <div class="toolkit-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+          </div>
+          <h3 class="toolkit-card-title">Operations &amp; Workspaces</h3>
+          <div class="toolkit-tags">
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z"/></svg>
+              Google Workspace
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm2 3v12h2v-4l4 4h4V6h-2v4l-4-4H6z"/></svg>
+              Notion
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5S10.67 19 11.5 19s1.5-.67 1.5-1.5z M12 5a4 4 0 0 1 4 4c0 3.2-4 8-4 8s-4-4.8-4-8a4 4 0 0 1 4-4z"/></svg>
+              Sprout Social
+            </span>
+          </div>
+        </div>
+        
+        <!-- Creative & Social -->
+        <div class="toolkit-card">
+          <div class="toolkit-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path><line x1="12" y1="2" x2="12" y2="4"></line><line x1="12" y1="20" x2="12" y2="22"></line><line x1="2" y1="12" x2="4" y2="12"></line><line x1="20" y1="12" x2="22" y2="12"></line></svg>
+          </div>
+          <h3 class="toolkit-card-title">Creative &amp; Social</h3>
+          <div class="toolkit-tags">
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-3-8a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm3-3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm4 4a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
+              Canva
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1V12h3v3h-3v6.8c4.56-.93 8-4.96 8-9.8z"/></svg>
+              Facebook Business
+            </span>
+            <span class="toolkit-tag">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+              Instagram
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 4: Core Services -->
+    <section id="services" class="reveal">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Areas of Expertise</span>
+        <h2 class="section-title">Core Services</h2>
+      </div>
+      
+      <div class="services-tabs-container">
+        <!-- Left Side: Tabs Selection -->
+        <div class="services-tabs-menu">
+          <button class="service-tab-btn active" data-tab="ai-integrations">
+            <span class="service-tab-btn-title">AI &amp; Integrations</span>
+            <span class="service-tab-btn-subtitle">Automations &amp; Workflows</span>
+          </button>
+          
+          <button class="service-tab-btn" data-tab="ecommerce-ops">
+            <span class="service-tab-btn-title">E-Commerce &amp; CRM</span>
+            <span class="service-tab-btn-subtitle">Backend Operations &amp; Logistics</span>
+          </button>
+          
+          <button class="service-tab-btn" data-tab="executive-support">
+            <span class="service-tab-btn-title">Executive Support</span>
+            <span class="service-tab-btn-subtitle">Reporting &amp; Communications</span>
+          </button>
+        </div>
+        
+        <!-- Right Side: Active Tab Details -->
+        <div class="services-tabs-content">
+          <!-- Tab 1: AI Integrations -->
+          <div class="service-panel active" id="ai-integrations">
+            <div class="service-panel-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="21" y1="12" x2="9" y2="12"></line><line x1="12" y1="21" x2="12" y2="9"></line></svg>
+            </div>
+            <h3 class="service-panel-title">AI Automation &amp; Integrations</h3>
+            <p class="service-panel-description">I deploy custom workflows using tools like n8n, Make, and Zapier to eliminate repetitive administrative tasks and sync data seamlessly across your platforms, reducing manual data-entry errors and overhead costs.</p>
+            
+            <div class="service-bullets">
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Custom AI Agents &amp; Chatbots</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> n8n &amp; Make.com Workflows</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Automated CRM Synctions</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Data Extraction &amp; Formatting</div>
+            </div>
+          </div>
+          
+          <!-- Tab 2: E-Commerce Ops -->
+          <div class="service-panel" id="ecommerce-ops">
+            <div class="service-panel-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            </div>
+            <h3 class="service-panel-title">E-Commerce &amp; CRM Operations</h3>
+            <p class="service-panel-description">Managing end-to-end backend logistics, structuring complex product data in Shopify and Plytix PIM, managing fulfillment integrations via Checkout Champ, and resolving high-stakes customer service escalations with extreme precision.</p>
+            
+            <div class="service-bullets">
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Shopify Product Structuring</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Plytix PIM Integration</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Checkout Champ Management</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Fulfillment Resolution</div>
+            </div>
+          </div>
+          
+          <!-- Tab 3: Executive Support -->
+          <div class="service-panel" id="executive-support">
+            <div class="service-panel-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3 class="service-panel-title">Executive Support &amp; Cross-Channel Communications</h3>
+            <p class="service-panel-description">I take care of daily operational complexity so that leadership can focus on growth. From organizing calendars and structuring datasets to managing inbox loops and social communications, I connect tech and administrative operations.</p>
+            
+            <div class="service-bullets">
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Calendar &amp; Scheduling Sync</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Inbox Rapid Response Loop</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Operations Performance Reports</div>
+              <div class="service-bullet"><div class="service-bullet-dot"></div> Cross-functional Liaison</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 5: Professional Experience -->
+    <section id="experience">
+      <div class="section-title-wrapper" style="text-align: center;">
+        <span class="section-subtitle">Professional Path</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      
+      <div class="timeline">
+        <!-- Milestone 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Active Operations</span>
+            <h3 class="timeline-title">Executive Assistant</h3>
+            <span class="timeline-company">Mighty HQ (US E-Commerce)</span>
+            <p class="timeline-desc">Responsible for managing day-to-day marketing assets, backend e-commerce products, CRM system workflows, and addressing customer service risk escalations immediately.</p>
+          </div>
+        </div>
+        
+        <!-- Milestone 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Core Support</span>
+            <h3 class="timeline-title">Operations &amp; Data Coordinator</h3>
+            <span class="timeline-company">Executive Assistant (Philippines)</span>
+            <p class="timeline-desc">Handled executive calendar mapping, operations database management, and Shopify/PIM structural alignment for complex inventories.</p>
+          </div>
+        </div>
+        
+        <!-- Milestone 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Social Growth</span>
+            <h3 class="timeline-title">Social Media Manager</h3>
+            <span class="timeline-company">Meliorem Restobar (Philippines)</span>
+            <p class="timeline-desc">Directed social media engagement, outbound strategy, content creation scheduling, and inbound customer request resolution.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 6: Work Examples Gallery -->
+    <section id="work" class="reveal">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Case Studies</span>
+        <h2 class="section-title">Work Examples</h2>
+      </div>
+      
+      <!-- Gallery Cards -->
+      <div class="gallery-grid">
+        <!-- Example 1: n8n Workflow -->
+        <div class="gallery-card" data-category="automations">
+          <div class="gallery-media">
+            <img src="assets/ai-automations-screenshot.png" alt="n8n Daily Inbox Triage & Calendar Assistant" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-card-tag">n8n / Google Workspace / AI</span>
+            <h3 class="gallery-card-title">Daily Inbox Triage &amp; Calendar Assistant</h3>
+            <p class="gallery-card-desc">A custom automation engine that filters, classifies, and manages daily executive communication. The agent separates actionable emails from non-actionable ones, outlines required response tasks, handles Google Calendar scheduling, and compiles clean daily digests of spam, trash, and low-priority emails for quick scanning.</p>
+
+          </div>
+        </div>
+        
+        <!-- Example 2: Checkout Champ CRM -->
+        <div class="gallery-card" data-category="ecommerce">
+          <div class="gallery-media">
+            <img src="assets/crm-screenshot.png" alt="Checkout Champ CRM / Shopify Backend Architecture Layout" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-card-tag">CRM / Shopify</span>
+            <h3 class="gallery-card-title">Backend Campaigns Architecture</h3>
+            <p class="gallery-card-desc">Structuring system endpoints inside Checkout Champ CRM, managing product lists, setting up pricing tiers, and aligning Shopify inventories.</p>
+
+          </div>
+        </div>
+        
+        <!-- Example 3: Prompt Engineering -->
+        <div class="gallery-card" data-category="creative">
+          <div class="gallery-media prompt-editor-container">
+            <div class="editor-header">
+              <div class="editor-dots">
+                <span class="editor-dot red"></span>
+                <span class="editor-dot yellow"></span>
+                <span class="editor-dot green"></span>
+              </div>
+              <span class="editor-filename">customer_support_sop.md</span>
+            </div>
+            <div class="editor-body">
+              <p class="editor-intro">Act as a senior customer support agent</p>
+              <p class="editor-subtitle">Your task is to generate customer support replies that match internal CS macros, tone, and SOP.</p>
+              
+              <h4 class="editor-section">OUTPUT FORMAT (MANDATORY)</h4>
+              
+              <h5 class="editor-subsection">📧 PASTE-READY EMAIL (Instant Copy)</h5>
+              <div class="editor-code">[Write the email only - clean, ready to paste, no explanations inside]</div>
+              
+              <h5 class="editor-subsection">🧠 WHY THIS WORKS</h5>
+              <ul class="editor-list">
+                <li>Max 4 bullet points</li>
+                <li>Focus on tone, policy protection, and strategy</li>
+              </ul>
+              
+              <h4 class="editor-section">EMAIL RULES</h4>
+              <ul class="editor-list">
+                <li><strong>Structure:</strong>
+                  <ul>
+                    <li>Greeting</li>
+                    <li>(If inbound) Thank you for reaching out</li>
+                    <li>Acknowledge issue</li>
+                    <li>Resolution/explanation</li>
+                    <li>Reassurance / expectations</li>
+                    <li>Closing line</li>
+                    <li>Signature: Best, Rei</li>
+                  </ul>
+                </li>
+                <li><strong>Tone:</strong> Calm, confident, professional, slightly conversational (never emotional, never robotic)</li>
+                <li><strong>Language:</strong> Simple, clear, direct, no fluff</li>
+                <li><strong>Formatting:</strong> Use hyphens (-) only (no em dashes)</li>
+              </ul>
+              
+              <h4 class="editor-section">CRITICAL RULES</h4>
+              <ul class="editor-list">
+                <li>Do not admit fault unless required</li>
+                <li>Do not overexplain</li>
+                <li>Avoid back-and-forth</li>
+                <li>Solve in one reply when possible</li>
+              </ul>
+              
+              <h4 class="editor-section">OUTBOUND VS INBOUND</h4>
+              <ul class="editor-list">
+                <li><strong>Inbound:</strong> include "Thank you for reaching out"</li>
+                <li><strong>Outbound:</strong> use "We’re reaching out regarding your order"</li>
+                <li><em>Never mix both</em></li>
+              </ul>
+              
+              <h4 class="editor-section">POLICY</h4>
+              <ul class="editor-list">
+                <li>Retention over refunds</li>
+                <li>Be firm but polite when denying</li>
+                <li>Use reassurance when saying no</li>
+              </ul>
+              
+              <h4 class="editor-section">VIP RULES</h4>
+              <ul class="editor-list">
+                <li>Customer must opt in (not automatic)</li>
+                <li>Highlight value:
+                  <ul>
+                    <li>Free $70 product</li>
+                    <li>Free shipping</li>
+                    <li>Monthly store credits</li>
+                  </ul>
+                </li>
+                <li>Do not approve refunds unless allowed</li>
+                <li>Be calm and firm when rejecting</li>
+              </ul>
+              
+              <h4 class="editor-section">COMMON CASES</h4>
+              <ul class="editor-list">
+                <li><strong>OOS:</strong> apologize + confirm refund processed</li>
+                <li><strong>Exchange:</strong> treat as normal order + guide review</li>
+                <li><strong>Shipping:</strong> set expectations + reassure</li>
+                <li><strong>Missing item:</strong> take action if valid</li>
+              </ul>
+              
+              <h4 class="editor-section">FB COMMENTS</h4>
+              <ul class="editor-list">
+                <li>1-2 sentences</li>
+                <li>Simple, friendly, reusable</li>
+              </ul>
+              
+              <h4 class="editor-section">ADAPT TONE</h4>
+              <ul class="editor-list">
+                <li><strong>Angry:</strong> calm + firm</li>
+                <li><strong>Confused:</strong> clear + helpful</li>
+                <li><strong>Neutral:</strong> efficient</li>
+              </ul>
+              
+              <h4 class="editor-section">GOAL</h4>
+              <p>Produce paste-ready replies that match macros, reduce refunds, prevent escalation, and maintain brand tone.</p>
+              
+              <p class="editor-footer-note">Wait for my ticket before responding.</p>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-card-tag">Prompt Engineering</span>
+            <h3 class="gallery-card-title">AI Content Generation Engines</h3>
+            <p class="gallery-card-desc">Writing custom prompt architectures for copywriting engines, automatic content templates, and generating personalized auto-responders.</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 7: Testimonials Slider -->
+    <section id="testimonials" class="reveal">
+      <div class="section-title-wrapper" style="text-align: center;">
+        <span class="section-subtitle">Client Success</span>
+        <h2 class="section-title">Testimonials</h2>
+      </div>
+      
+      <div class="testimonials-container">
+        <div class="testimonials-track" id="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <div class="testimonial-rating">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="testimonial-quote">"Honestly, having Allen on the team was a total game changer for us. He picked up our backend workflows incredibly fast and just took complete ownership of them from day one. He is super easy to talk to, and whenever a weird issue pops up, he is already diving in to solve it before we even ask. Working with him has been an absolute breeze."</p>
+            <div class="testimonial-author-info">
+              <div class="testimonial-avatar">MH</div>
+              <div class="testimonial-author-details">
+                <span class="testimonial-name">Mighty HQ</span>
+                <span class="testimonial-role">US E-Commerce Brand</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-rating">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="testimonial-quote">"Allen is hands down one of the best tech partners we have ever worked with. He brought so much clarity to our daily operations and automated a ton of repetitive tasks that used to eat up our hours. Having him around has honestly made our lives so much easier."</p>
+            <div class="testimonial-author-info">
+              <div class="testimonial-avatar">OM</div>
+              <div class="testimonial-author-details">
+                <span class="testimonial-name">Operations Manager</span>
+                <span class="testimonial-role">Philippines Operations Lead</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-rating">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="testimonial-quote">"Allen was an absolute lifesaver when things got chaotic with our daily operations. He jumped straight into our social accounts, handled a crazy volume of customer messages without missing a single beat, and kept all of our promo content on track. He does not just manage a page, he actually makes running the daily business feel effortless."</p>
+            <div class="testimonial-author-info">
+              <div class="testimonial-avatar">MR</div>
+              <div class="testimonial-author-details">
+                <span class="testimonial-name">Meliorem Restobar</span>
+                <span class="testimonial-role">Social Media &amp; Venue Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Controls -->
+        <div class="testimonial-controls">
+          <div class="testimonial-dots" id="testimonial-dots">
+            <div class="testimonial-dot active" data-slide="0"></div>
+            <div class="testimonial-dot" data-slide="1"></div>
+            <div class="testimonial-dot" data-slide="2"></div>
+          </div>
+          
+          <div class="testimonial-arrows">
+            <button class="testimonial-arrow" id="prev-testimonial-btn" aria-label="Previous Testimonial">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            </button>
+            <button class="testimonial-arrow" id="next-testimonial-btn" aria-label="Next Testimonial">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 8: The Sales Pitch -->
+    <section id="pitch" class="reveal">
+      <div class="section-title-wrapper" style="text-align: center;">
+        <span class="section-subtitle">Value Proposition</span>
+        <h2 class="section-title">What's in it for you?</h2>
+      </div>
+      
+      <div class="pitch-container">
+        <div class="pitch-card">
+          <img src="assets/logo.png" alt="Rei Logo" class="pitch-logo">
+          <p class="pitch-text">"Bringing me onto your team is less about adding another headcount and more about introducing a quiet, predictable leverage to your daily workflow. The main convenience I offer is a backend that handles itself."</p>
+          <p class="pitch-text-highlight">Because technology moves fast, I make it a priority to constantly study and adapt to the latest digital tools and AI trends. When your data architecture, customer loops, and automations are properly synced using the best available tech, you no longer have to spend your mornings double-checking tasks. My goal is to absorb that background noise and deliver clean, forward-thinking results.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 9: Engagement & Contact -->
+    <section id="contact" class="reveal">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Engagement &amp; Contact</h2>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Contact Information Info -->
+        <div class="contact-info">
+          <div class="contact-header-text">
+            <h3>Let's start building workflows together</h3>
+            <p>Ready to automate and scale your operations? Reach out directly through these platforms or schedule a direct consultation.</p>
+          </div>
+          
+          <div class="contact-methods">
+            <!-- Email -->
+            <a href="mailto:allenreipayumo@gmail.com" class="contact-method-card">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Email Me</span>
+                <span class="contact-value">allenreipayumo@gmail.com</span>
+              </div>
+            </a>
+            
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/rei-p-276b95267/" target="_blank" rel="noopener noreferrer" class="contact-method-card">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Connect on LinkedIn</span>
+              </div>
+            </a>
+            
+            <!-- Google Calendar / CTA -->
+            <a href="https://calendar.app.google/YijyERwmNfRdS1VC7" target="_blank" rel="noopener noreferrer" class="contact-method-card">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><path d="M8 14h8"></path><path d="M8 18h6"></path></svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Book a Schedule</span>
+                <span class="contact-value">Book via Google Calendar</span>
+              </div>
+            </a>
+          </div>
+          
+          <!-- CV & Certificates Action Buttons -->
+          <div class="contact-actions-row">
+            <button onclick="alert('CV link coming soon!')">View my CV</button>
+            <button onclick="alert('Certificates listing coming soon!')">Certificates</button>
+          </div>
+          
+          <div class="contact-footer">
+            <span>Allen Rei Payumo</span>
+            <div class="contact-socials">
+              <a href="mailto:allenreipayumo@gmail.com" class="social-icon-btn" aria-label="Email">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/rei-p-276b95267/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Message Form -->
+        <div class="contact-form-card">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" name="name" class="form-control" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email Address</label>
+                <input type="email" id="form-email" name="email" class="form-control" placeholder="john@example.com" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" name="subject" class="form-control" placeholder="Automations Inquiry" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-message">Detailed Message</label>
+              <textarea id="form-message" name="message" class="form-control" placeholder="Tell me about your operations, tech stack, and what processes you'd like to automate..." required></textarea>
+            </div>
+            
+            <button type="submit" class="form-submit-btn" id="submit-btn">
+              <span>Send Message</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       Footer
+       ========================================== -->
+  <footer class="footer-bottom">
+    <p>&copy; 2026 Allen Rei Payumo. All Rights Reserved. Built with absolute operational efficiency.</p>
+  </footer>
+
+  <!-- Floating action button: Surprise Me -->
+  <button class="surprise-fab" id="surprise-fab" aria-label="Surprise Me">
+    <span>Surprise Me ✨</span>
+  </button>
+
+  <!-- Surprise Modal -->
+  <div id="surprise-modal" class="surprise-modal">
+    <div class="surprise-modal-content">
+      <span class="close-surprise-modal" id="close-surprise-modal">&times;</span>
+      <div class="surprise-icon">✨</div>
+      <h3 class="surprise-modal-title">A Quick Reminder</h3>
+      <p class="surprise-quote-text" id="surprise-quote-text">Click below to receive a surprise quote.</p>
+      <button class="surprise-next-btn" id="surprise-next-btn">
+        <span>Another One</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="gallery-modal" class="gallery-modal">
+    <span class="close-modal" id="close-modal">&times;</span>
+    <div class="modal-content-wrapper">
+      <div id="modal-image-container" class="modal-media-container"></div>
+      <div id="modal-details-container" class="modal-details-container">
+        <span id="modal-tag" class="modal-tag">Category</span>
+        <h3 id="modal-title" class="modal-title">Project Title</h3>
+        <p id="modal-desc" class="modal-desc">Project Description goes here...</p>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Page Interactivity Script -->
+  <script src="script.js"></script>
+</body>
+</html>
